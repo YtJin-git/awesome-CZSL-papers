@@ -51,6 +51,7 @@ Compositional Zero-Shot Learning (CZSL) studies recognition of unseen compositio
 - **Task-Driven Modular Networks for Zero-Shot Compositional Learning(TMN)** (2019 ICCV), Senthil Purushwalkamet al. [[pdf]](https://openaccess.thecvf.com/content_ICCV_2019/papers/Purushwalkam_Task-Driven_Modular_Networks_for_Zero-Shot_Compositional_Learning_ICCV_2019_paper.pdf)
 
 ### CLIP-based CZSL Methods
+- **Primitive Memory Networks with Qualified Prompts for Compositional Zero-Shot Learning** (2026 TIP), Yutang Jin et al. [[pdf]](https://ieeexplore.ieee.org/document/11773295) [[code]](https://github.com/YtJin-git/PMNQP)
 - **Bridging the Modality Gap in Compositional Zero-Shot Learning via Sparse Alignment and Unimodal Memory Bank** (2026 CVPR), Yang Zhang et al. [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bridging_the_Modality_Gap_in_Compositional_Zero-Shot_Learning_via_Sparse_CVPR_2026_paper.html)
 - **FlowComposer: Composable Flows for Compositional Zero-Shot Learning** (2026 CVPR), Zhenqi He et al. [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/He_FlowComposer_Composable_Flows_for_Compositional_Zero-Shot_Learning_CVPR_2026_paper.html)
 - **Prototype-Conditioned Imagination for Compositional Zero-Shot Learning** (2026 ECCV), Yifan Zhu and Haofeng Zhang [[pdf]](https://doi.org/10.1007/978-3-032-37490-5_15)
@@ -87,6 +88,7 @@ Compositional Zero-Shot Learning (CZSL) studies recognition of unseen compositio
 
 
 # Paper List Sorted by Year
+- **Primitive Memory Networks with Qualified Prompts for Compositional Zero-Shot Learning** (2026 TIP), Yutang Jin et al. [[pdf]](https://ieeexplore.ieee.org/document/11773295) [[code]](https://github.com/YtJin-git/PMNQP)
 - **Bridging the Modality Gap in Compositional Zero-Shot Learning via Sparse Alignment and Unimodal Memory Bank** (2026 CVPR), Yang Zhang et al. [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bridging_the_Modality_Gap_in_Compositional_Zero-Shot_Learning_via_Sparse_CVPR_2026_paper.html)
 - **FlowComposer: Composable Flows for Compositional Zero-Shot Learning** (2026 CVPR), Zhenqi He et al. [[pdf]](https://openaccess.thecvf.com/content/CVPR2026/html/He_FlowComposer_Composable_Flows_for_Compositional_Zero-Shot_Learning_CVPR_2026_paper.html)
 - **Prototype-Conditioned Imagination for Compositional Zero-Shot Learning** (2026 ECCV), Yifan Zhu and Haofeng Zhang [[pdf]](https://doi.org/10.1007/978-3-032-37490-5_15)
